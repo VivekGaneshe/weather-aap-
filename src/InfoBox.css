@@ -1,0 +1,29 @@
+.InfoBox
+{
+    text-align: center;
+}
+.cardContainer
+{
+    display: flex;
+    justify-content: center;
+}
+
+
+.cardone:hover
+{
+    border: 5px solid rgb(140, 153, 65);
+    size: 20px;
+}
+.cardtwo:hover
+{
+   color: black;
+   font-size: small;
+}
+.cardthree
+{
+  color: rgb(57, 54, 54);
+}
+.cardthree:hover
+{
+  color: rgb(0, 0, 0);
+}
